@@ -1,4 +1,3 @@
-pyproject.toml
 setup.py
 notebooks/__init__.py
 notebooks/app_streamlit.py
