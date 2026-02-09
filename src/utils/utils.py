@@ -1,0 +1,1 @@
+def getHello(name: str) -> str:    return f"Hello, {name}. To you and to everybody else too!!"
