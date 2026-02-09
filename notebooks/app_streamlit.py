@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 from sqlalchemy import text
-from config import engine_mysql, engine_pg
+from src.config import engine_mysql, engine_pg
 
 st.set_page_config(page_title="Data Cross-Check", layout="wide")
 

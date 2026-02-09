@@ -1,7 +1,7 @@
 # %%
 import pandas as pd
 from sqlalchemy import text
-from config import engine_mysql, engine_pg
+from src.config import engine_mysql, engine_pg
 
 # Configurações de exibição do Pandas para o terminal/notebook
 pd.set_option('display.max_colwidth', None)
